@@ -388,7 +388,7 @@ libapk                            3.0.9-r0          apk
 libattr                           2.5.2-r2          apk                    
 libbsd                            0.12.2-r0         apk                    
 libbz2                            1.0.8-r6          apk                    
-libcrypto3                        3.5.9-r1          apk                    
+libcrypto3                        3.5.10-r0         apk                    
 libcurl                           8.23.0-r0         apk                    
 libexpat                          2.11.0-r0         apk                    
 libffi                            3.8.2-r0          apk                    
@@ -400,7 +400,7 @@ libncursesw                       6.6_p20260516-r0  apk
 libpng                            1.6.59-r0         apk                    
 libproc2                          4.0.6-r0          apk                    
 libpsl                            0.21.5-r3         apk                    
-libssl3                           3.5.9-r1          apk                    
+libssl3                           3.5.10-r0         apk                    
 libstdc++                         15.2.0-r5         apk                    
 libunistring                      1.4.2-r0          apk                    
 libuv                             1.52.1-r0         apk                    
@@ -620,7 +620,7 @@ sequelize-pool                    2.3.0             npm
 serve-static                      1.16.3            npm                    
 set-function-length               1.2.2             npm                    
 setprototypeof                    1.2.0             npm                    
-shadow                            4.18.0-r1         apk                    
+shadow                            4.20.4-r0         apk                    
 shimmer                           1.2.1             npm                    
 side-channel                      1.1.1             npm                    
 side-channel-list                 1.0.1             npm                    
@@ -754,4 +754,4 @@ yallist                           5.0.0             npm
 z-schema                          5.0.5             npm                    
 zip-stream                        7.0.5             npm                    
 zlib                              1.4-r0            apk                    
-zstd-libs                         1.5.7-r2          apk                    
+zstd-libs                         1.6.0-r1          apk                    
